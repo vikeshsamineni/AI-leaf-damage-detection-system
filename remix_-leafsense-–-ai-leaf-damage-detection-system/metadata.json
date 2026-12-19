@@ -1,0 +1,8 @@
+{
+  "name": "Remix: LeafSense – AI Leaf Damage Detection System",
+  "description": "An AI-powered system that detects and classifies plant leaf damage using advanced image processing and deep learning.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
